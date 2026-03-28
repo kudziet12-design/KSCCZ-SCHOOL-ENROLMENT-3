@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrollment System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+    <img src="images.jpg" class="logo">
+
+    <h1>ENROLL NOW</h1>
+    <p class="subtitle">Future Starts Here 🚀</p>
+
+    <form id="enrollmentForm">
+
+        <div class="field">
+            <input type="text" id="studentName" required>
+            <label>Full Name</label>
+        </div>
+
+        <div class="field">
+            <input type="date" id="dob" required>
+          
+			
+        </div>
+
+        <div class="field">
+            <select id="grade" required>
+                <option value=""></option>
+                <option>Form 1</option>
+                <option>Form 2</option>
+                <option>Form 3</option>
+                <option>Form 4</option>
+                <option>Form 5</option>
+                <option>Form 6</option>
+            </select>
+            <label>Grade</label>
+        </div>
+
+        <button type="submit">SUBMIT ⚡</button>
+
+        <p id="errorMessage" class="error"></p>
+        <p id="successMessage" class="success"></p>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
